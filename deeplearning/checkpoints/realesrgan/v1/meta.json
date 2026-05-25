@@ -1,0 +1,7 @@
+{
+  "date_utc": "2026-05-22T08:59:14Z",
+  "scale": 4,
+  "source_weights": "D:\\MSA-FPT\\Image Super-Resolution for Low-Quality Images\\data\\weights\\RealESRGAN_x4plus.pth",
+  "source_sha256": "4fa0d38905f75ac06eb49a7951b426670021be3018265fd191d2125df9d682f1",
+  "notes": "pretrained (no training here)"
+}

@@ -1,0 +1,8 @@
+{
+  "date_utc": "2026-05-24T07:57:22Z",
+  "scale": 4,
+  "source_weights": "D:\\MSA-FPT\\Image Super-Resolution for Low-Quality Images\\data\\weights\\001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth",
+  "source_sha256": "129dc773ba2d4c07f3eb0bb116fbe692011b7cc072d9ca12797cd3748198610a",
+  "source_url": "https://github.com/JingyunLiang/SwinIR/releases/download/v0.0/001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth",
+  "notes": "pretrained (no training here)"
+}

@@ -1,0 +1,95 @@
+# =============================================================================
+# .gitignore — Image Super-Resolution project
+# =============================================================================
+# Pushed to GitHub:
+#   - All source (classic/, deeplearning/, shared/, scripts/, app.py, eval.py)
+#   - Small SRCNN checkpoints (~250 KB total — trained from scratch, cheap to commit)
+#   - Benchmark numbers (results/*.csv, results/*.md, results/grids/)
+#   - Full report deliverables (report/*.md, report/*.html, report/figures/)
+#   - Notebooks (notebooks/*.ipynb)
+#   - Registry & config (registry.json, requirements.txt)
+#
+# NOT pushed:
+#   - The datasets (data/ — ~8 GB, regenerable via download_data.sh)
+#   - Large pretrained weights: ESRGAN, Real-ESRGAN, SwinIR
+#     (~64 MB each). HTTPS pushes from a home connection repeatedly hit
+#     HTTP 408 on these. They are distributed separately as a zip — see
+#     `GETTING_STARTED.md` § "Getting the pretrained weights".
+#   - Python bytecode, virtualenvs, jupyter checkpoints
+#   - Editor / OS metadata, Claude-local settings (.claude/)
+# =============================================================================
+
+# --- Data (huge, regenerable) ------------------------------------------------
+data/
+!data/.gitkeep
+
+# --- Large pretrained weights (distributed separately as a zip) --------------
+# These three .pth files are ~57-64 MB each. They are kept out of git because
+# pushing the combined ~185 MB pack repeatedly timed out the GitHub HTTPS RPC.
+# See GETTING_STARTED.md § "Getting the pretrained weights" for how cloners
+# obtain them.
+deeplearning/checkpoints/esrgan/v1/weights.pth
+deeplearning/checkpoints/realesrgan/v1/weights.pth
+deeplearning/checkpoints/swinir/v1/weights.pth
+
+# --- Python ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# --- Virtual environments ----------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# --- Jupyter -----------------------------------------------------------------
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# --- Editor / IDE ------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS ----------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Claude Code local metadata ----------------------------------------------
+.claude/
+.planning/
+
+# --- Secrets / local env files -----------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Logs --------------------------------------------------------------------
+*.log
+!deeplearning/checkpoints/*/v*/train.log
+
+# --- Temp / scratch ----------------------------------------------------------
+*.tmp
+*.bak
+.scratch/
+scratch/
+
+# --- Gradio runtime artifacts ------------------------------------------------
+gradio_cached_examples/
+flagged/

@@ -1,0 +1,22 @@
+model:
+  name: realesrgan
+  num_feat: 64
+  num_block: 23
+  num_grow_ch: 32
+scale: 4
+data: {}
+train:
+  pretrained_from: D:\MSA-FPT\Image Super-Resolution for Low-Quality Images\data\weights\RealESRGAN_x4plus.pth
+eval:
+  test_sets:
+  - Set5
+  - Set14
+  - BSD100
+  - Urban100
+  metrics:
+  - psnr
+  - ssim
+  - lpips
+  lpips_net: alex
+notes: official Real-ESRGAN-x4plus pretrained (Wang et al. 2021, synthetic real-world
+  LR)

@@ -1,0 +1,48 @@
+model:
+  name: srcnn
+  channels: 3            # 1 = Y-only (original paper), 3 = RGB
+  # filters/kernels can be overridden, defaults match Dong (2014)
+  # f1: 64
+  # f2: 32
+  # k1: 9
+  # k2: 1
+  # k3: 5
+
+scale: 4
+
+data:
+  # root: data            # uncomment to override; default = repo/data
+  hr_patch: 128           # multiple of scale
+  num_workers: 4
+  pin_memory: true
+
+train:
+  # CPU-realistic recipe. Original SRCNN paper trains for ~10^8 iterations
+  # (would be weeks on CPU). We use a higher LR + cosine decay to converge in
+  # an order of magnitude fewer epochs. Result is a "well-trained-enough"
+  # SRCNN that beats bicubic PSNR — sufficient for the perception-distortion
+  # comparison in the report, not a paper-quality reproduction.
+  epochs: 50
+  batch_size: 16
+  loss: l2                # l1 | l2 | mse  (paper uses MSE/l2)
+  optimizer: adam
+  lr: 1.0e-3
+  weight_decay: 0.0
+  betas: [0.9, 0.999]
+  scheduler:
+    type: cosine
+    T_max: 50
+    eta_min: 1.0e-5
+  grad_clip: null
+  amp: true               # mixed precision on CUDA (no-op on CPU)
+  seed: 42
+  val_every: 10           # full-res val on DIV2K val is slow on CPU; only every 10
+  save_every: null        # null = save best + last only
+  log_interval: 25
+
+eval:
+  test_sets: [Set5, Set14, BSD100, Urban100]
+  metrics: [psnr, ssim, lpips]
+  lpips_net: alex
+
+notes: "srcnn 50ep lr=1e-3 cosine — cpu-realistic, beats bicubic baseline"

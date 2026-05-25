@@ -1,0 +1,24 @@
+2026-05-22 17:42:05 | INFO | train pairs = 800, val pairs = 100, scale = x4
+2026-05-22 17:42:11 | INFO | starting training: epochs=50, device=cpu, amp=False
+2026-05-22 17:43:56 | INFO | epoch   1/50  iter    25/50  loss=0.04412  lr=1.00e-03
+2026-05-22 17:44:32 | INFO | epoch   1/50  iter    50/50  loss=0.02674  lr=1.00e-03
+2026-05-22 17:44:53 | INFO | epoch   2/50  iter    25/50  loss=0.00569  lr=9.99e-04
+2026-05-22 17:45:21 | INFO | epoch   2/50  iter    50/50  loss=0.00523  lr=9.99e-04
+2026-05-22 17:45:57 | INFO | epoch   3/50  iter    25/50  loss=0.00403  lr=9.96e-04
+2026-05-22 17:46:25 | INFO | epoch   3/50  iter    50/50  loss=0.00417  lr=9.96e-04
+2026-05-22 17:46:56 | INFO | epoch   4/50  iter    25/50  loss=0.00398  lr=9.91e-04
+2026-05-22 17:47:19 | INFO | epoch   4/50  iter    50/50  loss=0.00396  lr=9.91e-04
+2026-05-22 17:47:43 | INFO | epoch   5/50  iter    25/50  loss=0.00356  lr=9.84e-04
+2026-05-22 17:48:03 | INFO | epoch   5/50  iter    50/50  loss=0.00375  lr=9.84e-04
+2026-05-22 17:48:43 | INFO | epoch   6/50  iter    25/50  loss=0.00369  lr=9.76e-04
+2026-05-22 17:49:20 | INFO | epoch   6/50  iter    50/50  loss=0.00369  lr=9.76e-04
+2026-05-22 17:50:02 | INFO | epoch   7/50  iter    25/50  loss=0.00385  lr=9.65e-04
+2026-05-22 17:50:38 | INFO | epoch   7/50  iter    50/50  loss=0.00369  lr=9.65e-04
+2026-05-22 17:51:05 | INFO | epoch   8/50  iter    25/50  loss=0.00348  lr=9.53e-04
+2026-05-22 17:51:25 | INFO | epoch   8/50  iter    50/50  loss=0.00358  lr=9.53e-04
+2026-05-22 17:51:49 | INFO | epoch   9/50  iter    25/50  loss=0.00355  lr=9.39e-04
+2026-05-22 17:52:08 | INFO | epoch   9/50  iter    50/50  loss=0.00352  lr=9.39e-04
+2026-05-22 17:52:30 | INFO | epoch  10/50  iter    25/50  loss=0.00328  lr=9.23e-04
+2026-05-22 17:52:50 | INFO | epoch  10/50  iter    50/50  loss=0.00348  lr=9.23e-04
+2026-05-22 17:56:38 | INFO | [val] epoch  10  PSNR=28.447dB  (new best)
+2026-05-22 17:56:58 | INFO | epoch  11/50  iter    25/50  loss=0.00324  lr=9.05e-04

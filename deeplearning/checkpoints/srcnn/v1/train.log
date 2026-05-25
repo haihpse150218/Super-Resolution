@@ -1,0 +1,10 @@
+2026-05-22 17:32:22 | INFO | train pairs = 800, val pairs = 100, scale = x4
+2026-05-22 17:32:23 | INFO | starting training: epochs=1, device=cpu, amp=False
+2026-05-22 17:33:12 | INFO | epoch   1/1  iter    50/50  loss=0.06128  lr=1.00e-04
+2026-05-22 17:37:21 | INFO | [val] epoch   1  PSNR=24.482dB  (new best)
+2026-05-22 17:37:21 | INFO | training done in 297.8s; best val PSNR=24.482 @ epoch 1
+2026-05-22 17:37:24 | INFO | [test] Set5: PSNR=24.1829  SSIM=0.6819  LPIPS=0.6006
+2026-05-22 17:37:32 | INFO | [test] Set14: PSNR=22.7400  SSIM=0.5816  LPIPS=0.6977
+2026-05-22 17:38:07 | INFO | [test] BSD100: PSNR=23.3610  SSIM=0.5582  LPIPS=0.7282
+2026-05-22 17:40:08 | INFO | [test] Urban100: PSNR=20.5907  SSIM=0.5348  LPIPS=0.6644
+2026-05-22 17:40:08 | INFO | registered srcnn/v1  promoted_to_latest=False

@@ -1,0 +1,149 @@
+{
+  "esrgan": {
+    "latest": "v1",
+    "versions": {
+      "v1": {
+        "date": "2026-05-22T07:41:47+00:00",
+        "notes": "official ESRGAN-x4 pretrained",
+        "metrics": {
+          "psnr": {
+            "Set5": 30.504209290559743,
+            "Set14": 25.436742150995236,
+            "BSD100": 24.440004723603526,
+            "Urban100": 24.359032632457925
+          },
+          "ssim": {
+            "Set5": 0.8522622921793579,
+            "Set14": 0.6722292350297375,
+            "BSD100": 0.627835089877847,
+            "Urban100": 0.7332273684233145
+          },
+          "lpips": {
+            "Set5": 0.07518962770700455,
+            "Set14": 0.13611366812671935,
+            "BSD100": 0.16529668033123016,
+            "Urban100": 0.12313465341925621
+          }
+        },
+        "pretrained_from": "D:\\MSA-FPT\\Image Super-Resolution for Low-Quality Images\\data\\weights\\RRDB_ESRGAN_x4.pth"
+      }
+    }
+  },
+  "realesrgan": {
+    "latest": "v1",
+    "versions": {
+      "v1": {
+        "date": "2026-05-22T09:55:30+00:00",
+        "notes": "official Real-ESRGAN-x4plus pretrained (Wang et al. 2021, synthetic real-world LR)",
+        "metrics": {
+          "psnr": {
+            "Set5": 26.622949764742373,
+            "Set14": 24.728556937735267,
+            "BSD100": 24.21950264096422,
+            "Urban100": 22.67306181082914
+          },
+          "ssim": {
+            "Set5": 0.806755893029956,
+            "Set14": 0.6729277837751653,
+            "BSD100": 0.6288939656414727,
+            "Urban100": 0.685597995485524
+          },
+          "lpips": {
+            "Set5": 0.16933369487524033,
+            "Set14": 0.23753456611718451,
+            "BSD100": 0.2841346791386604,
+            "Urban100": 0.21395100455731153
+          }
+        },
+        "pretrained_from": "D:\\MSA-FPT\\Image Super-Resolution for Low-Quality Images\\data\\weights\\RealESRGAN_x4plus.pth"
+      }
+    }
+  },
+  "srcnn": {
+    "latest": "v2",
+    "versions": {
+      "v1": {
+        "date": "2026-05-22T10:40:08+00:00",
+        "notes": "1-epoch timing smoke",
+        "metrics": {
+          "psnr": {
+            "Set5": 24.18285396884167,
+            "Set14": 22.739950985969283,
+            "BSD100": 23.3610384895071,
+            "Urban100": 20.59074338620956
+          },
+          "ssim": {
+            "Set5": 0.681875856976226,
+            "Set14": 0.5815749345548137,
+            "BSD100": 0.5581564422497131,
+            "Urban100": 0.5347714870092498
+          },
+          "lpips": {
+            "Set5": 0.6006370306015014,
+            "Set14": 0.6977426324571881,
+            "BSD100": 0.7282346442341805,
+            "Urban100": 0.664395561516285
+          }
+        },
+        "best_epoch": 1,
+        "val_psnr": 24.48184778983365
+      },
+      "v2": {
+        "date": "2026-05-23T07:35:10+00:00",
+        "notes": "10 epochs CPU DIV2K_train (v2 finalized from interrupted run)",
+        "metrics": {
+          "psnr": {
+            "Set5": 28.967008067031564,
+            "Set14": 25.936852404544855,
+            "BSD100": 25.75840337356952,
+            "Urban100": 23.50445515999033
+          },
+          "ssim": {
+            "Set5": 0.8235778110224181,
+            "Set14": 0.7066957464315794,
+            "BSD100": 0.6756761385201862,
+            "Urban100": 0.6784813945264283
+          },
+          "lpips": {
+            "Set5": 0.32327657341957095,
+            "Set14": 0.43749986588954926,
+            "BSD100": 0.5162291926145554,
+            "Urban100": 0.4540988951921463
+          }
+        },
+        "best_epoch": 10,
+        "val_psnr": 28.447
+      }
+    }
+  },
+  "swinir": {
+    "latest": "v1",
+    "versions": {
+      "v1": {
+        "date": "2026-05-24T08:40:43+00:00",
+        "notes": "official SwinIR-M x4 classical-SR pretrained (Liang et al. 2021)",
+        "metrics": {
+          "psnr": {
+            "Set5": 32.75584795887444,
+            "Set14": 27.604015812048278,
+            "BSD100": 26.38538488857231,
+            "Urban100": 27.083127297527266
+          },
+          "ssim": {
+            "Set5": 0.9020813880642411,
+            "Set14": 0.7580750539052844,
+            "BSD100": 0.7172859915338127,
+            "Urban100": 0.8166389915921985
+          },
+          "lpips": {
+            "Set5": 0.16866954714059829,
+            "Set14": 0.2722840891884906,
+            "BSD100": 0.3616187018156052,
+            "Urban100": 0.1926711736433208
+          }
+        },
+        "pretrained_from": "D:\\MSA-FPT\\Image Super-Resolution for Low-Quality Images\\data\\weights\\001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth"
+      }
+    }
+  }
+}

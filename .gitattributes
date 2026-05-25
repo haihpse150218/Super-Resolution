@@ -1,0 +1,30 @@
+# Auto-detect text vs binary. Normalize line endings on commit to LF.
+* text=auto eol=lf
+
+# Force LF on shell scripts so they keep executing on Linux after
+# checkout from a Windows clone.
+*.sh        text eol=lf
+download_data.sh  text eol=lf
+start_app.sh      text eol=lf
+
+# Windows-only files: keep CRLF
+*.bat       text eol=crlf
+*.ps1       text eol=crlf
+
+# Treat these as binary (no diffs, no line-ending conversion)
+*.pth       binary
+*.pt        binary
+*.bin       binary
+*.png       binary
+*.jpg       binary
+*.jpeg      binary
+*.gif       binary
+*.zip       binary
+*.tar       binary
+*.tar.gz    binary
+*.tgz       binary
+*.npy       binary
+*.npz       binary
+
+# Jupyter notebooks: stable JSON diff
+*.ipynb     text eol=lf

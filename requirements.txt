@@ -1,0 +1,22 @@
+# Core
+torch>=2.0
+torchvision>=0.15
+numpy>=1.24
+Pillow>=10.0
+PyYAML>=6.0
+tqdm>=4.65
+
+# SR framework + pretrained weights
+basicsr>=1.4.2
+
+# Metrics
+torchmetrics>=1.0
+lpips>=0.1.4
+scikit-image>=0.22   # SSIM reference + image utilities
+
+# Data
+datasets>=2.14       # HuggingFace datasets (benchmark sets)
+super-image>=0.1.7   # optional convenience wrappers
+
+# Demo (Tier 2, optional)
+gradio>=4.0

@@ -1,0 +1,40 @@
+model:
+  name: srcnn
+  channels: 3
+scale: 4
+data:
+  hr_patch: 128
+  num_workers: 4
+  pin_memory: true
+train:
+  epochs: 50
+  batch_size: 16
+  loss: l2
+  optimizer: adam
+  lr: 0.001
+  weight_decay: 0.0
+  betas:
+  - 0.9
+  - 0.999
+  scheduler:
+    type: cosine
+    T_max: 50
+    eta_min: 1.0e-05
+  grad_clip: null
+  amp: true
+  seed: 42
+  val_every: 10
+  save_every: null
+  log_interval: 25
+eval:
+  test_sets:
+  - Set5
+  - Set14
+  - BSD100
+  - Urban100
+  metrics:
+  - psnr
+  - ssim
+  - lpips
+  lpips_net: alex
+notes: "srcnn 50ep lr=1e-3 cosine \u2014 cpu-realistic, beats bicubic baseline"

@@ -1,0 +1,41 @@
+model:
+  name: swinir
+  upscale: 4
+  in_chans: 3
+  img_size: 48
+  window_size: 8
+  img_range: 1.0
+  depths:
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  embed_dim: 180
+  num_heads:
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  - 6
+  mlp_ratio: 2
+  upsampler: pixelshuffle
+  resi_connection: 1conv
+scale: 4
+data: {}
+train:
+  pretrained_from: D:\MSA-FPT\Image Super-Resolution for Low-Quality Images\data\weights\001_classicalSR_DIV2K_s48w8_SwinIR-M_x4.pth
+eval:
+  test_sets:
+  - Set5
+  - Set14
+  - BSD100
+  - Urban100
+  metrics:
+  - psnr
+  - ssim
+  - lpips
+  lpips_net: alex
+notes: official SwinIR-M classical-SR x4 pretrained (Liang et al. 2021, DIV2K, bicubic-LR)

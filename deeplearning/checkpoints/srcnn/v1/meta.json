@@ -1,0 +1,10 @@
+{
+  "date_utc": "2026-05-22T10:40:08Z",
+  "git_commit": null,
+  "scale": 4,
+  "train_set": "DIV2K_train",
+  "epochs": 1,
+  "seed": 42,
+  "notes": "1-epoch timing smoke",
+  "train_time_s": 297.8
+}
