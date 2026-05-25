@@ -29,13 +29,17 @@ Also tracked: benchmark CSVs (`results/benchmark_final.csv`), all 5 report figur
 
 The repo's three large `.pth` files (~185 MB combined) are distributed **outside git** because the home-network HTTPS push to GitHub kept timing out at ~150 MB. Two ways to get them:
 
-### Option 1 — receive the zip from the project owner
+### Option 1 — download from GitHub Releases (recommended)
 
-Ask `haihpse150218` for `pretrained_weights.zip` (~180 MB). Unzip from the repo root:
+The zip is attached to release [`v1.0.0`](https://github.com/haihpse150218/Super-Resolution/releases/tag/v1.0.0) (161 MB). One-liner from the repo root:
 
 ```bash
-unzip pretrained_weights.zip                # creates the 3 files in their expected paths
-# Verify after unzip:
+curl -L -o pretrained_weights.zip \
+    https://github.com/haihpse150218/Super-Resolution/releases/download/v1.0.0/pretrained_weights.zip
+unzip pretrained_weights.zip                # extracts the 3 files into their expected paths
+rm pretrained_weights.zip                   # optional cleanup
+
+# Verify:
 ls -lh deeplearning/checkpoints/esrgan/v1/weights.pth        # ~64 MB
 ls -lh deeplearning/checkpoints/realesrgan/v1/weights.pth    # ~64 MB
 ls -lh deeplearning/checkpoints/swinir/v1/weights.pth        # ~57 MB

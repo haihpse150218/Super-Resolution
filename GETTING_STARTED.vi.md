@@ -29,13 +29,17 @@ Cũng được track: benchmark CSV (`results/benchmark_final.csv`), cả 5 hìn
 
 Ba file `.pth` lớn (~185 MB tổng) được phân phối **ngoài git** vì push HTTPS từ mạng nhà liên tục bị timeout ở khoảng ~150 MB. Hai cách lấy:
 
-### Cách 1 — nhận zip từ chủ project
+### Cách 1 — tải từ GitHub Releases (khuyến nghị)
 
-Liên hệ `haihpse150218` xin `pretrained_weights.zip` (~180 MB). Giải nén từ thư mục gốc của repo:
+Zip được attach vào release [`v1.0.0`](https://github.com/haihpse150218/Super-Resolution/releases/tag/v1.0.0) (161 MB). Một dòng lệnh từ thư mục gốc repo:
 
 ```bash
-unzip pretrained_weights.zip                # tạo 3 file vào đúng vị trí
-# Verify sau khi giải nén:
+curl -L -o pretrained_weights.zip \
+    https://github.com/haihpse150218/Super-Resolution/releases/download/v1.0.0/pretrained_weights.zip
+unzip pretrained_weights.zip                # giải nén 3 file vào đúng vị trí
+rm pretrained_weights.zip                   # cleanup tuỳ chọn
+
+# Verify:
 ls -lh deeplearning/checkpoints/esrgan/v1/weights.pth        # ~64 MB
 ls -lh deeplearning/checkpoints/realesrgan/v1/weights.pth    # ~64 MB
 ls -lh deeplearning/checkpoints/swinir/v1/weights.pth        # ~57 MB
